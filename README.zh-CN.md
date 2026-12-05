@@ -39,6 +39,15 @@ TourBox Micro 是一个原生 macOS 桥接应用，把 TourBox Console 的 Max/M
 
 <p align="center"><sub>独立状态色玻璃灯：没有包围整排灯的背景底板，也没有持续空转的装饰动画。</sub></p>
 
+## 2026 年 11 月 Codex 兼容性更新
+
+[TourBox Micro 0.11.0](https://github.com/MJYKIM99/tourbox-micro/releases/tag/v0.11.0)
+恢复了 TourBox Elite 上的最近对话切换和按住说话功能。Quick Chat 现在会打开
+Codex 的 Show Mini 浮层，「设置 → 控制映射」中也新增了 15 个可选操作。
+
+升级后，选择「设置 → 总览 → 重新安装 Codex 集成」，然后重启一次 Codex，
+加载更新后的快捷键。此版本仅提供源码；请参阅[快速开始](#快速开始)在本机编译。
+
 ## 核心能力
 
 | 能力 | 说明 |
