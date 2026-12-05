@@ -41,6 +41,17 @@ lifecycle persistence in one small menu-bar app.
 
 <p align="center"><sub>Independent state-colored glass lights: no enclosing background plate and no continuous idle animation.</sub></p>
 
+## November 2026 Codex compatibility
+
+[TourBox Micro 0.11.0](https://github.com/MJYKIM99/tourbox-micro/releases/tag/v0.11.0)
+restores recent-chat cycling and push-to-talk dictation on TourBox Elite.
+Quick Chat now opens Codex's Show Mini overlay, and 15 more actions are
+available in **Settings → Control Mapping**.
+
+After upgrading, select **Settings → Overview → Reinstall Codex Integration**,
+then restart Codex once to load the updated shortcuts. The release is
+source-only; see [Quick start](#quick-start) to build it locally.
+
 ## Highlights
 
 | Capability | What it provides |
